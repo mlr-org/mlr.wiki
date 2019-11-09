@@ -12,6 +12,11 @@
   <a href="https://github.com/mlr-org/mlr/wiki/CI-Guide">CI Setup Guide</a>
 </h3>
 
+<h3 align="left">
+  <a href="
+https://github.com/mlr-org/mlr/wiki/Reproducibility-between-R--=-v3.5.x-and-R--=-v3.6.x">Reproducibility between R <= v3.5.x and R >= v3.6.x</a>
+</h3>
+
 <h2 align="left">
 Notes for Developers
 </h2>
