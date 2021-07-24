@@ -1,4 +1,4 @@
-<img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo.png" style="width: 100%"/> 
+<img src="https://github.com/mlr-org/mlr/blob/main/man/figures/logo.png" style="width: 100%"/> 
 
 <h2 align="left">
   General
